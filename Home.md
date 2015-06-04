@@ -6,3 +6,4 @@ Try out the API using [postman google chrome extension](https://chrome.google.co
 Routes:
 
 [Users](https://github.com/pslim/DontEatAloneAPI/wiki/Users)
+[Matches](https://github.com/pslim/DontEatAloneAPI/wiki/Match)
