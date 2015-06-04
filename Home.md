@@ -4,6 +4,8 @@
 
 [Current Tasks](https://github.com/pslim/DontEatAloneAPI/issues)
 
+Tasks that are being worked on currently are assigned
+
 
 
 ### Try out the API using:
