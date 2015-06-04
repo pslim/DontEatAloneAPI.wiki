@@ -1,6 +1,14 @@
 # Welcome to the DontEatAloneAPI wiki!
 
-Try out the API using [postman google chrome extension](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en)
+### Up and coming tasks for the backend are listed here:
+
+[Current Tasks](https://github.com/pslim/DontEatAloneAPI/issues)
+
+
+
+### Try out the API using:
+
+ [postman google chrome extension](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en)
 
 
 ### Routes:
