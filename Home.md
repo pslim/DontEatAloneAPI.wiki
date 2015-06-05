@@ -15,6 +15,8 @@ Tasks that are being worked on currently are assigned
 
 ### Routes:
 
+[Sessions](https://github.com/pslim/DontEatAloneAPI/wiki/Sessions)
+
 [Users](https://github.com/pslim/DontEatAloneAPI/wiki/Users)
 
 [Matches](https://github.com/pslim/DontEatAloneAPI/wiki/Match)
