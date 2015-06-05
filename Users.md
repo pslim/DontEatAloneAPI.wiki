@@ -1,14 +1,14 @@
 ## GET Requests
 
 ### Get all users
-`GET` `http://donteatalone.paigelim.com/users`
+`GET` `http://donteatalone.paigelim.com/api/v1/users`
 
 ### Get a user by userId
-`GET` `http://donteatalone.paigelim.com/users/<userId>`
+`GET` `http://donteatalone.paigelim.com/api/v1/users/<userId>`
 
 Example:
 
-`http://donteatalone.paigelim.com/users/1`
+`http://donteatalone.paigelim.com/api/v1/users/1`
 ```json
 {
     "id": "1",
@@ -27,7 +27,7 @@ Example:
 ## POST Requests
 
 ### Create a new user
-`POST` `http://donteatalone.paigelim.com/users`
+`POST` `http://donteatalone.paigelim.com/api/v1/users`
 
 | Parameter        | Description    |
 | ---------------- |:--------------:|
