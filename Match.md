@@ -1,3 +1,5 @@
+## API Endpoints:
+
 [GET all matches](#get-all-matches) - Gets all matches
 
 [GET all matches for a user](#get-all-matches-for-a-user) - Gets all matches that match a user
