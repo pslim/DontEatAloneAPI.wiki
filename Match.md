@@ -6,7 +6,7 @@
 
 [POST a new match](#create-a-new-match) - Creates a new match
 
-[PUT a match](#modify-an-existing-preference) - Modify an existing preference
+[PUT a match](#modify-an-existing-preference) - Modify an existing preference (Not used)
 
 [DELETE a match](#delete-an-existing-preference) - Delete an existing match
 
