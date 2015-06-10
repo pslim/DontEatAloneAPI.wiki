@@ -19,6 +19,11 @@
 ### Get all matches for a user
 `GET` `http://donteatalone.paigelim.com/api/v1/users/<userId>/matches`
 
+| Parameter        | Type                | Description                                 |
+| ---------------- |:-------------------:|:-------------------------------------------:|
+| page             | Integer             | Change the page of items returned           |
+| limit            | Integer             | Limits the # of items returned              |
+
 Example:
 
 `http://donteatalone.paigelim.com/api/v1/users/2/matches`
@@ -90,8 +95,6 @@ Example:
 | gender           | Char(1), 'G', 'F'   | The preferred gender with other users       |
 | start_time       | Timestamp           | The start of the user's availability        |
 | end_time         | Timestamp           | The end of the user's availability          |
-| page             | Integer             | Change the page of items returned           |
-| limit            | Integer             | Limits the # of items returned              |
 
 ## PUT Requests
 
