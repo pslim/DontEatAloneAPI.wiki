@@ -90,9 +90,12 @@ Example:
 | gender           | char(1), 'G', 'F'   |
 | start_time       | timestamp           |
 | end_time         | timestamp           |
+
+
+| Options          | Description         |
 | ---------------- |:-------------------:|
-| blah             | blah                |
-| ---------------- |:-------------------:|
+| page             |                     |
+| limit            |                     |
 
 
 ## PUT Requests
