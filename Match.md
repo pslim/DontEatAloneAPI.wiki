@@ -1,9 +1,16 @@
+* GET all matches - Get all matches
+* GET all matches for a user - Get all matches that match a user
+* POST a new match - Create a new match
+* PUT a match - Modify an existing match
+* DELETE a match - Delete an existing match
+
+
 ## GET Requests
 
 ### Get all matches
 `GET` `http://donteatalone.paigelim.com/api/v1/matches`
 
-### Get matches for userId
+### Get all matches for a user
 `GET` `http://donteatalone.paigelim.com/api/v1/users/<userId>/matches`
 
 Example:
@@ -46,7 +53,9 @@ Example:
                     }
                 }
             },
-...
+
+                   ]
+ 
     },
     "paginator": {
         "total_count": 199,
@@ -63,7 +72,23 @@ Example:
 ### Create a new match
 `POST` `http://donteatalone.paigelim.com/api/v1/matches`
 
-| Parameter        | Description    |
-| ---------------- |:--------------:|
-| email            |required, unique|
-| password         |required        |  
+| Parameter        | Description         |
+| ---------------- |:-------------------:|
+| user_id          | required, unique    |
+| max_distance     | integer             |
+| min_age          | integer             |
+| max_age          | integer             | 
+| min_price        | integer             |
+| max_price        | integer             |
+| comment          | string(200)         |
+| gender           | char(1), 'G', 'F'   |
+| start_time       | timestamp           |
+| end_time         | timestamp           |
+
+
+## PUT Requests
+
+### TODO: Do we allow users to modify their preference?
+
+
+## DELETE Requests
