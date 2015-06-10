@@ -1,6 +1,9 @@
-* GET all matches - Get all matches
+[GET all matches](.#Get all matches) - Get all matches
+
 * GET all matches for a user - Get all matches that match a user
+
 * POST a new match - Create a new match
+
 * PUT a match - Modify an existing match
 * DELETE a match - Delete an existing match
 
