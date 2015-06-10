@@ -78,18 +78,18 @@ Example:
 ### Create a new match
 `POST` `http://donteatalone.paigelim.com/api/v1/matches`
 
-| Parameter        | Description         |
-| ---------------- |:-------------------:|
-| user_id          | required, unique    |
-| max_distance     | integer             |
-| min_age          | integer             |
-| max_age          | integer             | 
-| min_price        | integer             |
-| max_price        | integer             |
-| comment          | string(200)         |
-| gender           | char(1), 'G', 'F'   |
-| start_time       | timestamp           |
-| end_time         | timestamp           |
+| Parameter        | Type                | Description                                 |
+| ---------------- |:-------------------:|:-------------------------------------------:|
+| user_id          | required, unique    | The user creating the preference            |
+| max_distance     | integer             | The max distance preferred with other users |
+| min_age          | integer             | The min age preferred with other users      |
+| max_age          | integer             | The max age preferred with other users      |
+| min_price        | integer             | The min price preferred                     |
+| max_price        | integer             | The max price preferred                     |
+| comment          | string(200)         | A comment that other users can see          |
+| gender           | char(1), 'G', 'F'   | The preferred gender with other users       |
+| start_time       | timestamp           | The start of the user's availability        |
+| end_time         | timestamp           | The end of the user's availability          |
 
 
 | Options          | Type              | Description                       |
