@@ -1,4 +1,4 @@
-[GET all matches](#Get all matches) - Get all matches
+[GET all matches](##Get all matches) - Get all matches
 
 * GET all matches for a user - Get all matches that match a user
 
