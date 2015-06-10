@@ -90,6 +90,9 @@ Example:
 | gender           | char(1), 'G', 'F'   |
 | start_time       | timestamp           |
 | end_time         | timestamp           |
+| ---------------- |:-------------------:|
+| blah             | blah                |
+| ---------------- |:-------------------:|
 
 
 ## PUT Requests
