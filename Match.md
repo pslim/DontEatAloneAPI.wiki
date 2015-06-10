@@ -1,11 +1,12 @@
-[GET all matches](#get-all-matches) - Get all matches
+[GET all matches](#get-all-matches) - Gets all matches
 
-* GET all matches for a user - Get all matches that match a user
+[GET all matches for a user](#get-all-matches-for-a-user) - Gets all matches that match a user
 
-* POST a new match - Create a new match
+[POST a new match](#create-a-new-match) - Creates a new match
 
-* PUT a match - Modify an existing match
-* DELETE a match - Delete an existing match
+[PUT a match](#modify-an-existing-preference) - Modify an existing preference
+
+[DELETE a match](#delete-an-existing-preference) - Delete an existing match
 
 
 ## GET Requests
@@ -91,7 +92,9 @@ Example:
 
 ## PUT Requests
 
-### TODO: Do we allow users to modify their preference?
-
+### Modify an existing preference
 
 ## DELETE Requests
+
+### Delete an existing preference
+
