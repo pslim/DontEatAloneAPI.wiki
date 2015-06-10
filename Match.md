@@ -92,10 +92,10 @@ Example:
 | end_time         | timestamp           |
 
 
-| Options          | Description         |
-| ---------------- |:-------------------:|
-| page             |                     |
-| limit            |                     |
+| Options          | Type              | Description                       |
+| ---------------- |:-----------------:|:---------------------------------:|
+| page             | Integer           | Change the page of items returned |
+| limit            | Integer           | Limits the # of items returned    |
 
 
 ## PUT Requests
