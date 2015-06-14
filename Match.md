@@ -81,6 +81,8 @@
 ### Get all matches for a user
 `GET` `http://donteatalone.paigelim.com/api/v1/users/<userId>/matches`
 
+Note: Currently does not check distance for matching
+
 | Parameter        | Type                | Description                                 |
 | ---------------- |:-------------------:|:-------------------------------------------:|
 | page             | Integer             | Change the page of items returned           |
