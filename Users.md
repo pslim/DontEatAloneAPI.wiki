@@ -88,7 +88,7 @@ Example:
 | age                   | Integer         | The user's age                                  |
 | description           | String          | The user may put a description about themselves |
 
-Success:
+Example Success(profile fields optional):
 ```json
 {
     "user": {
@@ -110,6 +110,18 @@ Success:
         }
     },
     "message": "User successfully created."
+}
+```
+
+Fail example:
+```json
+{
+    "message": "There were validation errors",
+    "errors": {
+        "password_confirmation": [
+            "The password confirmation field is required."
+        ]
+    }
 }
 ```
   
