@@ -88,56 +88,58 @@
 
 Example:
 
-`http://donteatalone.paigelim.com/api/v1/users/2/matches`
+`http://donteatalone.paigelim.com/api/v1/users/4/matches`
 ```json
 {
-    "data": {
-        "matches": [
-            {
-                "id": "1",
-                "user_id": "1",
-                "max_distance": "215",
-                "min_age": "16",
-                "max_age": "55",
-                "min_price": "2",
-                "max_price": "62",
-                "comment": "Eveniet enim itaque et quo repudiandae mollitia eos sunt esse.",
-                "gender": "F",
-                "start_time": "2015-06-08 21:24:45",
-                "end_time": "2015-06-09 12:44:42",
-                "created_at": "2015-06-08 21:24:45",
-                "updated_at": "2015-06-08 21:24:45",
-                "user": {
-                    "id": "1",
-                    "email": "wTromp@Nader.com",
-                    "created_at": "2015-06-08 21:24:28",
-                    "updated_at": "2015-06-08 21:24:28",
-                    "profile": {
-                        "id": "1",
-                        "user_id": "1",
-                        "name": "Dr. Adolf Windler PhD",
-                        "image_url": "http://lorempixel.com/640/480/cats/?96074",
-                        "gender": "F",
-                        "age": "22",
-                        "rating": "20",
-                        "description": "Voluptatem repellendus occaecati est nihil eveniet harum. Ut rem necessitatibus molestias ducimus iste quasi. Quasi rerum quas qui voluptatem non sunt assumenda vel.",
-                        "created_at": "2015-06-08 21:24:45",
-                        "updated_at": "2015-06-08 21:24:45"
-                    }
-                }
-            },
-
-                   ]
- 
+    "preference": {
+        "user_id": 4,
+        "max_distance": 217,
+        "min_age": 16,
+        "max_age": 22,
+        "min_price": 8,
+        "max_price": 97,
+        "comment": "Ducimus nihil laudantium nihil autem omnis cum molestiae.",
+        "gender": "F",
+        "start_time": "2015-06-14 18:46:46",
+        "end_time": "2015-06-15 03:19:04",
+        "profile": {
+            "id": 4,
+            "user_id": 4,
+            "name": "Chelsea Bernhard",
+            "image_url": "http://lorempixel.com/640/480/cats/?11206",
+            "gender": "F",
+            "rating": 88
+        }
     },
+    "matches": [
+        {
+            "user_id": 176,
+            "max_distance": 317,
+            "min_age": 15,
+            "max_age": 53,
+            "min_price": 9,
+            "max_price": 83,
+            "comment": "Occaecati dolorem ut rerum accusantium eos nihil.",
+            "gender": "F",
+            "start_time": "2015-06-14 18:46:46",
+            "end_time": "2015-06-14 23:10:56",
+            "profile": {
+                "id": 176,
+                "user_id": 176,
+                "name": "Vernie Leuschke",
+                "image_url": "http://lorempixel.com/640/480/cats/?25413",
+                "gender": "F",
+                "rating": 44
+            }
+        }
+    ],
     "paginator": {
-        "total_count": 199,
-        "total_pages": 7,
+        "total_count": 1,
+        "total_pages": 1,
         "current_page": 1,
-        "limit": 30
+        "limit": 15
     }
 }
-
 ```
 
 ## POST Requests
