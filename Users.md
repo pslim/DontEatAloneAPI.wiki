@@ -2,6 +2,13 @@
 
 ### Get all users
 `GET` `http://donteatalone.paigelim.com/api/v1/users`
+
+| Parameter        | Type                | Description                                 |
+| ---------------- |:-------------------:|:-------------------------------------------:|
+| page             | Integer             | Change the page of items returned           |
+| limit            | Integer             | Limits the # of items returned              |
+
+
 ```json
 {
     "users": [
