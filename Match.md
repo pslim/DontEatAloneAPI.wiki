@@ -16,6 +16,12 @@
 ### Get all matches
 `GET` `http://donteatalone.paigelim.com/api/v1/matches`
 
+| Parameter        | Type                | Description                                 |
+| ---------------- |:-------------------:|:-------------------------------------------:|
+| page             | Integer             | Change the page of items returned           |
+| limit            | Integer             | Limits the # of items returned              |
+
+
 ```json
 {
     "matches": [
