@@ -162,7 +162,7 @@ Example:
 
 start_time/end_time example: 2015-06-14 18:46:00    (Will make this better later)
 
-Success:
+Success: Status 200
 ```json
 {
     "match": {
@@ -184,6 +184,24 @@ Success:
 }
 ```
 
+Fail:  Status 422
+```json
+{
+    "message": "There were validation errors",
+    "errors": {
+        "user_id": [
+            "The user id has already been taken."
+        ],
+        "min_age": [
+            "The min age field is required."
+        ],
+        "max_age": [
+            "The max age field is required."
+        ]
+    }
+}
+```
+
 ## PUT Requests
 
 ### Modify an existing preference
@@ -191,4 +209,3 @@ Success:
 ## DELETE Requests
 
 ### Delete an existing preference
-
