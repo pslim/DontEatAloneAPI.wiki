@@ -14,4 +14,6 @@
 
 [Users](https://github.com/pslim/DontEatAloneAPI/wiki/Users)
 
+[Profiles](https://github.com/pslim/DontEatAloneAPI/wiki/Profile)
+
 [Matches](https://github.com/pslim/DontEatAloneAPI/wiki/Match)
