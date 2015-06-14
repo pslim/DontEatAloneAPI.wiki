@@ -88,4 +88,28 @@ Example:
 | age                   | Integer         | The user's age                                  |
 | description           | String          | The user may put a description about themselves |
 
+Success:
+```json
+{
+    "user": {
+        "id": 201,
+        "email": "hi1@email.com",
+        "created_at": "2015-06-14 18:54:49",
+        "updated_at": "2015-06-14 18:54:49",
+        "profile": {
+            "id": 200,
+            "user_id": 201,
+            "name": null,
+            "image_url": null,
+            "gender": null,
+            "age": null,
+            "rating": null,
+            "description": null,
+            "created_at": "2015-06-14 18:54:49",
+            "updated_at": "2015-06-14 18:54:49"
+        }
+    },
+    "message": "User successfully created."
+}
+```
   
