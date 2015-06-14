@@ -154,7 +154,7 @@ Example:
 | min_price        | Integer             | The min price preferred                     |
 | max_price        | Integer             | The max price preferred                     |
 | comment          | String(200)         | A comment that other users can see          |
-| gender           | Char(1), 'G', 'F'   | The preferred gender with other users       |
+| gender           | Char(1), 'M', 'F'   | The preferred gender with other users       |
 | start_time       | Timestamp           | The start of the user's availability        |
 | end_time         | Timestamp           | The end of the user's availability          |
 
