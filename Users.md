@@ -2,6 +2,46 @@
 
 ### Get all users
 `GET` `http://donteatalone.paigelim.com/api/v1/users`
+```json
+{
+    "users": [
+        {
+            "id": 1,
+            "email": "Carolyne.Luettgen@yahoo.com",
+            "profile": {
+                "id": 1,
+                "user_id": 1,
+                "name": "Miss Lorna Dibbert",
+                "image_url": "http://lorempixel.com/640/480/cats/?60132",
+                "gender": "F",
+                "age": 21,
+                "description": "Minus voluptatem quisquam quibusdam sed. A quo sed fugit facilis perferendis dolores molestias. Sit veniam sed fuga aspernatur natus. Quas dignissimos perferendis voluptatibus incidunt nostrum quia possimus rerum."
+            }
+        },
+        {
+            "id": 2,
+            "email": "tCollins@gmail.com",
+            "profile": {
+                "id": 2,
+                "user_id": 2,
+                "name": "Lola Towne",
+                "image_url": "http://lorempixel.com/640/480/cats/?16784",
+                "gender": "M",
+                "age": 28,
+                "description": "Nisi qui id totam temporibus quia ipsam. Iusto iusto accusamus iusto similique accusantium et."
+            }
+        },
+
+
+    ],
+    "paginator": {
+        "total_count": 200,
+        "total_pages": 7,
+        "current_page": 1,
+        "limit": 30
+    }
+}
+```
 
 ### Get a user by userId
 `GET` `http://donteatalone.paigelim.com/api/v1/users/<userId>`
@@ -11,16 +51,24 @@ Example:
 `http://donteatalone.paigelim.com/api/v1/users/1`
 ```json
 {
-    "id": "1",
-    "email": "pslim@uwaterloo.ca",
-    "name": "Paige",
-    "image_url": "http://lorempixel.com/640/480/cats/?86696",
-    "gender": "F",
-    "age": "22",
-    "rating": "77",
-    "description": "Hellooooo",
-    "created_at": "-0001-11-30 00:00:00",
-    "updated_at": "-0001-11-30 00:00:00"
+    "user": {
+        "id": 1,
+        "email": "Carolyne.Luettgen@yahoo.com",
+        "created_at": "2015-06-14 18:46:30",
+        "updated_at": "2015-06-14 18:46:30",
+        "profile": {
+            "id": 1,
+            "user_id": 1,
+            "name": "Miss Lorna Dibbert",
+            "image_url": "http://lorempixel.com/640/480/cats/?60132",
+            "gender": "F",
+            "age": 21,
+            "rating": 77,
+            "description": "Minus voluptatem quisquam quibusdam sed. A quo sed fugit facilis perferendis dolores molestias. Sit veniam sed fuga aspernatur natus. Quas dignissimos perferendis voluptatibus incidunt nostrum quia possimus rerum.",
+            "created_at": "2015-06-14 18:46:46",
+            "updated_at": "2015-06-14 18:46:46"
+        }
+    }
 }
 ```
 
@@ -29,9 +77,15 @@ Example:
 ### Create a new user
 `POST` `http://donteatalone.paigelim.com/api/v1/users`
 
-| Parameter        | Description    |
-| ---------------- |:--------------:|
-| email            |required, unique|
-| password         |required        |  
+| Parameter             | Type            | Description                                     |
+| ----------------------|:---------------:|-------------------------------------------------|
+| email                 | Required, Unique| The user's email                                |
+| password              | Required        | The user's password                             |
+| password_confirmation | Required        | User must confirm password                      |
+| name                  | String          | The user's name                                 |
+| image_url             | String          | The user's display picture                      |
+| gender                | Char(1), 'M','F'| The user's gender                               |
+| age                   | Integer         | The user's age                                  |
+| description           | String          | The user may put a description about themselves |
 
   
