@@ -1,8 +1,7 @@
 ## API Endpoints:
+[POST Like User](#like-a-user) - Increment a user's like count.
 
-POST Like a user
-
-POST Dislike a user
+[POST Dislike User](#dislike-a-user) - Increment a users' dislike count.
 
 ### Like a user
 `POST` `http://donteatalone.paigelim.com/api/v1/users/<user_id>/like`
