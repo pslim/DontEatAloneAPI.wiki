@@ -4,6 +4,8 @@
 
 [GET all matches for a user](#get-all-matches-for-a-user) - Gets all matches that match a user
 
+[GET a match] - Gets a specific match
+
 [POST a new match](#create-a-new-match) - Creates a new match
 
 [PUT a match](#modify-an-existing-preference) - Modify an existing preference (Not used)
@@ -146,6 +148,39 @@ Example:
         "total_pages": 1,
         "current_page": 1,
         "limit": 15
+    }
+}
+```
+
+### Get a specific match
+`GET` `http://donteatalone.paigelim.com/api/v1/matches/<match_id>`
+
+Success Example:
+
+`GET` `http://donteatalone.paigelim.com/api/v1/matches/3`
+
+```json
+{
+    "match": {
+        "id": "3",
+        "user_id": "3",
+        "max_distance": "172",
+        "min_age": "10",
+        "max_age": "43",
+        "min_price": "2",
+        "max_price": "45",
+        "comment": "Dignissimos molestiae voluptatem autem ut qui vero reiciendis.",
+        "gender": "M",
+        "start_time": "2015-06-15 01:54:37",
+        "end_time": "2015-06-15 14:37:44",
+        "profile": {
+            "id": "3",
+            "user_id": "3",
+            "name": "Levi Hirthe",
+            "image_url": "http://lorempixel.com/640/480/cats/?73418",
+            "gender": "F",
+            "rating": "24"
+        }
     }
 }
 ```
