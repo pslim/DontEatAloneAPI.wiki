@@ -16,4 +16,6 @@
 
 [Profiles](https://github.com/pslim/DontEatAloneAPI/wiki/Profile)
 
+[Ratings](https://github.com/pslim/DontEatAloneAPI/wiki/Ratings)
+
 [Matches](https://github.com/pslim/DontEatAloneAPI/wiki/Match)
