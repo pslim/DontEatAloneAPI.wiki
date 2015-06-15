@@ -222,6 +222,7 @@ Fail:  Status 422
 Success Example:
 
 `DELETE` `http://donteatalone.paigelim.com/api/v1/matches/1`
+
 `STATUS 200 OK`
 ```json
 {
