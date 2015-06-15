@@ -82,10 +82,10 @@ Success Example:
 
 ## PUT Requests
 
-`PUT` `http://donteatalone.paigelim.com/api/v1/users`
+`PUT` `http://donteatalone.paigelim.com/api/v1/profiles/<user_id>`
 
 Success example: 
-`PUT` `http://donteatalone.paigelim.com/api/v1/profiles/Carolyne.Luettgen@yahoo.com?name=blah`
+`PUT` `http://donteatalone.paigelim.com/api/v1/profiles/1?name=blah`
 
 `Status 200`
 ```json
