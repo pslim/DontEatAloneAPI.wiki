@@ -4,7 +4,7 @@
 
 [GET all matches for a user](#get-all-matches-for-a-user) - Gets all matches that match a user
 
-[GET a match] - Gets a specific match
+[GET a specific match](#get-a-specific-match) - Gets a specific match
 
 [POST a new match](#create-a-new-match) - Creates a new match
 
@@ -244,10 +244,6 @@ Fail:  Status 422
     }
 }
 ```
-
-## PUT Requests
-
-### Modify an existing preference
 
 ## DELETE Requests
 
