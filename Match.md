@@ -229,3 +229,15 @@ Success Example:
     "message": "Match has been successfully deleted."
 }
 ```
+
+Fail Example:
+
+`STATUS 404 Not Found`
+
+```json
+{
+    "error": {
+        "message": "Resource not found"
+    }
+}
+```
