@@ -43,6 +43,7 @@ Success Example:
 ```
 
 Fail Example(User does not exist):
+
 `404 Not Found`
 ```json
 {
