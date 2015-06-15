@@ -34,7 +34,9 @@ Fail Example(User does not exist):
 `POST` `http://donteatalone.paigelim.com/api/v1/users/<user_id>/dislike`
 
 Success Example:
+
 `200 OK`
+
 `POST` `http://donteatalone.paigelim.com/api/v1/users/1/dislike`
 ```json
 {
