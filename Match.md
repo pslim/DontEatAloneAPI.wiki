@@ -217,3 +217,14 @@ Fail:  Status 422
 ## DELETE Requests
 
 ### Delete an existing preference
+`DELETE` `http://donteatalone.paigelim.com/api/v1/matches/<match_id>`
+
+Success Example:
+
+`DELETE` `http://donteatalone.paigelim.com/api/v1/matches/1`
+`STATUS 200 OK`
+```json
+{
+    "message": "Match has been successfully deleted."
+}
+```
