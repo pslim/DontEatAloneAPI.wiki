@@ -33,7 +33,6 @@
             "max_distance": "7700",
             "latitude": "-56.708953",
             "longitude": "62.257230",
-            "distance": null,
             "min_age": "16",
             "max_age": "31",
             "min_price": "10",
@@ -58,7 +57,6 @@
             "max_distance": "2350",
             "latitude": "70.800907",
             "longitude": "55.257786",
-            "distance": null,
             "min_age": "13",
             "max_age": "60",
             "min_price": "10",
@@ -77,7 +75,6 @@
                 "dislikes": "17"
             }
         },
-
 
     ],
     "paginator": {
@@ -115,7 +112,6 @@ Note: 'Preference' is the user_id's preference, and 'Matches' are all the other 
         "max_distance": "3828",
         "latitude": "-86.284648",
         "longitude": "-13.282674",
-        "distance": null,
         "min_age": "16",
         "max_age": "28",
         "min_price": "0",
@@ -197,7 +193,7 @@ Note: 'Preference' is the user_id's preference, and 'Matches' are all the other 
 
 Success Example:
 
-`GET` `http://donteatalone.paigelim.com/api/v1/matches/3`
+`GET` `http://donteatalone.paigelim.com/api/v1/matches/10`
 
 ```json
 {
@@ -207,7 +203,6 @@ Success Example:
         "max_distance": "3828",
         "latitude": "-86.284648",
         "longitude": "-13.282674",
-        "distance": null,
         "min_age": "16",
         "max_age": "28",
         "min_price": "0",
