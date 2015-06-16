@@ -190,18 +190,18 @@ Success Example:
 ### Create a new match
 `POST` `http://donteatalone.paigelim.com/api/v1/matches`
 
-| Parameter        | Type                             | Description                                 |
-| ---------------- |:--------------------------------:|:-------------------------------------------:|
-| user_id          | Required, Unique                 | The user creating the preference            |
-| max_distance     | Required, Integer                | The max distance preferred with other users |
-| min_age          | Required, Integer                | The min age preferred with other users      |
-| max_age          | Required, Integer                | The max age preferred with other users      |
-| min_price        | Required, Integer                | The min price preferred                     |
-| max_price        | Required, Integer                | The max price preferred                     |
-| comment          | String(200)                      | A comment that other users can see          |
-| gender           | Required, Char(1), 'M', 'F'      | The preferred gender with other users       |
-| start_time       | Required, Timestamp(Y-m-d h:i:s) | The start of the user's availability        |
-| end_time         | Required, Timestamp(Y-m-d h:i:s) | The end of the user's availability          |
+| Parameter        | Type                             | Description                                     |
+| ---------------- |:--------------------------------:|:-----------------------------------------------:|
+| user_id          | Required, Unique                 | The user creating the preference                |
+| max_distance     | Required, Integer                | The max distance preferred with other users     |
+| min_age          | Required, Integer                | The min age preferred with other users          |
+| max_age          | Required, Integer                | The max age preferred with other users          |
+| min_price        | Required, Integer                | The min price preferred                         |
+| max_price        | Required, Integer                | The max price preferred                         |
+| comment          | String(200)                      | A comment that other users can see              |
+| gender           | Required, Char(1), 'M', 'F', 'N' | The preferred gender with other users(N is None)|
+| start_time       | Required, Timestamp(Y-m-d h:i:s) | The start of the user's availability            |
+| end_time         | Required, Timestamp(Y-m-d h:i:s) | The end of the user's availability              |
 
 start_time/end_time example: 2015-06-14 18:46:00    (Will make this better later)
 
@@ -209,19 +209,21 @@ Success: Status 200
 ```json
 {
     "match": {
-        "user_id": "200",
-        "max_distance": "123",
-        "min_age": "2",
-        "max_age": "20",
-        "min_price": "10",
-        "max_price": "100",
-        "comment": "blahblah",
-        "gender": "F",
-        "start_time": "2015-06-14 18:46:00",
-        "end_time": "2015-06-14 20:46:00",
-        "updated_at": "2015-06-14 19:10:30",
-        "created_at": "2015-06-14 19:10:30",
-        "id": 201
+        "user_id": "10",
+        "longitude": "33",
+        "latitude": "33",
+        "max_distance": "10000",
+        "min_age": "10",
+        "max_age": "100",
+        "min_price": "0",
+        "max_price": "1000",
+        "start_time": "2000-01-01 00:00:00",
+        "end_time": "2020-01-01 00:00:00",
+        "comment": null,
+        "gender": "N",
+        "updated_at": "2015-06-16 18:50:18",
+        "created_at": "2015-06-16 18:50:18",
+        "id": 1003
     },
     "message": "Match successfully created."
 }
