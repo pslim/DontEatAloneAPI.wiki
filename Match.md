@@ -28,59 +28,64 @@
 {
     "matches": [
         {
-            "user_id": 1,
-            "max_distance": 406,
-            "min_age": 15,
-            "max_age": 45,
-            "min_price": 2,
-            "max_price": 61,
-            "comment": "Eius est dolor dolores minus voluptatem quisquam quibusdam sed vel a.",
-            "gender": "F",
-            "start_time": "2015-06-11 18:03:55",
-            "end_time": "2015-06-11 20:51:09",
-            "user": {
-                "id": 1,
-                "email": "Carolyne.Luettgen@yahoo.com",
-                "profile": {
-                    "id": 1,
-                    "user_id": 1,
-                    "name": "Miss Lorna Dibbert",
-                    "image_url": "http://lorempixel.com/640/480/cats/?60132",
-                    "gender": "F",
-                    "rating": 77
-                }
+            "id": "1",
+            "user_id": "1",
+            "max_distance": "7700",
+            "latitude": "-56.708953",
+            "longitude": "62.257230",
+            "distance": null,
+            "min_age": "16",
+            "max_age": "31",
+            "min_price": "10",
+            "max_price": "97",
+            "comment": "Eum vero et dignissimos aut ullam rerum possimus quis voluptas tenetur commodi magni.",
+            "gender": "M",
+            "start_time": "2015-06-16 03:56:53",
+            "end_time": "2015-06-16 04:00:09",
+            "profile": {
+                "id": "1",
+                "user_id": "1",
+                "name": "Dr. London Witting I",
+                "image_url": "http://lorempixel.com/640/480/cats/?29836",
+                "gender": "F",
+                "likes": "89",
+                "dislikes": "17"
             }
         },
         {
-            "user_id": 2,
-            "max_distance": 323,
-            "min_age": 10,
-            "max_age": 40,
-            "min_price": 5,
-            "max_price": 39,
-            "comment": "Veniam sed fuga aspernatur natus earum quas dignissimos perferendis.",
-            "gender": "F",
-            "start_time": "2015-06-11 18:03:55",
-            "end_time": "2015-06-12 01:02:34",
-            "user": {
-                "id": 2,
-                "email": "tCollins@gmail.com",
-                "profile": {
-                    "id": 2,
-                    "user_id": 2,
-                    "name": "Lola Towne",
-                    "image_url": "http://lorempixel.com/640/480/cats/?16784",
-                    "gender": "M",
-                    "rating": 88
-                }
+            "id": "2",
+            "user_id": "2",
+            "max_distance": "2350",
+            "latitude": "70.800907",
+            "longitude": "55.257786",
+            "distance": null,
+            "min_age": "13",
+            "max_age": "60",
+            "min_price": "10",
+            "max_price": "40",
+            "comment": "Assumenda quo ut molestias aut quis sint autem ea sint ipsum.",
+            "gender": "M",
+            "start_time": "2015-06-16 03:56:53",
+            "end_time": "2015-06-16 23:56:50",
+            "profile": {
+                "id": "2",
+                "user_id": "2",
+                "name": "Prof. Gaylord Rohan",
+                "image_url": "http://lorempixel.com/640/480/cats/?44240",
+                "gender": "M",
+                "likes": "11",
+                "dislikes": "17"
             }
         },
 
- ],
+
+    ],
     "paginator": {
-        "total_count": 199,
-        "total_pages": 7,
+        "total_count": 999,
+        "total_pages": 34,
         "current_page": 1,
+        "next_page": "http://donteatalone.paigelim.com/api/v1/matches?page=2",
+        "prev_page": "",
         "limit": 30
     }
 }
@@ -98,56 +103,91 @@ Note: Currently does not check distance for matching
 
 Example:
 
-`http://donteatalone.paigelim.com/api/v1/users/4/matches`
+`http://donteatalone.paigelim.com/api/v1/users/10/matches`
+
+Note: 'Preference' is the user_id's preference, and 'Matches' are all the other people who matched the user_id.
+
 ```json
 {
     "preference": {
-        "user_id": 4,
-        "max_distance": 217,
-        "min_age": 16,
-        "max_age": 22,
-        "min_price": 8,
-        "max_price": 97,
-        "comment": "Ducimus nihil laudantium nihil autem omnis cum molestiae.",
-        "gender": "F",
-        "start_time": "2015-06-14 18:46:46",
-        "end_time": "2015-06-15 03:19:04",
+        "id": "10",
+        "user_id": "10",
+        "max_distance": "3828",
+        "latitude": "-86.284648",
+        "longitude": "-13.282674",
+        "distance": null,
+        "min_age": "16",
+        "max_age": "28",
+        "min_price": "0",
+        "max_price": "50",
+        "comment": "Odit et qui et consequuntur temporibus aut illum officia vero nemo assumenda.",
+        "gender": "M",
+        "start_time": "2015-06-16 03:56:53",
+        "end_time": "2015-06-16 09:46:01",
         "profile": {
-            "id": 4,
-            "user_id": 4,
-            "name": "Chelsea Bernhard",
-            "image_url": "http://lorempixel.com/640/480/cats/?11206",
+            "id": "10",
+            "user_id": "10",
+            "name": "Mr. Barney Will",
+            "image_url": "http://lorempixel.com/640/480/cats/?25773",
             "gender": "F",
-            "rating": 88
+            "likes": "97",
+            "dislikes": "83"
         }
     },
     "matches": [
         {
-            "user_id": 176,
-            "max_distance": 317,
-            "min_age": 15,
-            "max_age": 53,
-            "min_price": 9,
-            "max_price": 83,
-            "comment": "Occaecati dolorem ut rerum accusantium eos nihil.",
-            "gender": "F",
-            "start_time": "2015-06-14 18:46:46",
-            "end_time": "2015-06-14 23:10:56",
+            "id": "413",
+            "user_id": "413",
+            "max_distance": "5153",
+            "latitude": "-71.794353",
+            "longitude": "-135.657826",
+            "distance": 2271.6234775433,
+            "min_age": "13",
+            "max_age": "32",
+            "min_price": "1",
+            "max_price": "34",
+            "comment": "Quo voluptate et enim soluta omnis accusantium alias autem cupiditate cupiditate.",
+            "gender": "M",
+            "start_time": "2015-06-16 03:56:54",
+            "end_time": "2015-06-16 05:16:28",
             "profile": {
-                "id": 176,
-                "user_id": 176,
-                "name": "Vernie Leuschke",
-                "image_url": "http://lorempixel.com/640/480/cats/?25413",
-                "gender": "F",
-                "rating": 44
+                "id": "413",
+                "user_id": "413",
+                "name": "Dr. Don Collier",
+                "image_url": "http://lorempixel.com/640/480/cats/?95650",
+                "gender": "M",
+                "likes": "100",
+                "dislikes": "85"
+            }
+        },
+        {
+            "id": "925",
+            "user_id": "925",
+            "max_distance": "8074",
+            "latitude": "-60.298905",
+            "longitude": "-43.911683",
+            "distance": 2953.9484421482,
+            "min_age": "17",
+            "max_age": "53",
+            "min_price": "9",
+            "max_price": "30",
+            "comment": "Laudantium repudiandae dolore assumenda mollitia ullam quae cupiditate neque est.",
+            "gender": "M",
+            "start_time": "2015-06-16 03:56:54",
+            "end_time": "2015-06-16 07:18:57",
+            "profile": {
+                "id": "925",
+                "user_id": "925",
+                "name": "Dillon Swift V",
+                "image_url": "http://lorempixel.com/640/480/cats/?40699",
+                "gender": "M",
+                "likes": "31",
+                "dislikes": "17"
             }
         }
     ],
     "paginator": {
-        "total_count": 1,
-        "total_pages": 1,
-        "current_page": 1,
-        "limit": 15
+        "total_count": 2
     }
 }
 ```
@@ -162,24 +202,28 @@ Success Example:
 ```json
 {
     "match": {
-        "id": "3",
-        "user_id": "3",
-        "max_distance": "172",
-        "min_age": "10",
-        "max_age": "43",
-        "min_price": "2",
-        "max_price": "45",
-        "comment": "Dignissimos molestiae voluptatem autem ut qui vero reiciendis.",
+        "id": "10",
+        "user_id": "10",
+        "max_distance": "3828",
+        "latitude": "-86.284648",
+        "longitude": "-13.282674",
+        "distance": null,
+        "min_age": "16",
+        "max_age": "28",
+        "min_price": "0",
+        "max_price": "50",
+        "comment": "Odit et qui et consequuntur temporibus aut illum officia vero nemo assumenda.",
         "gender": "M",
-        "start_time": "2015-06-15 01:54:37",
-        "end_time": "2015-06-15 14:37:44",
+        "start_time": "2015-06-16 03:56:53",
+        "end_time": "2015-06-16 09:46:01",
         "profile": {
-            "id": "3",
-            "user_id": "3",
-            "name": "Levi Hirthe",
-            "image_url": "http://lorempixel.com/640/480/cats/?73418",
+            "id": "10",
+            "user_id": "10",
+            "name": "Mr. Barney Will",
+            "image_url": "http://lorempixel.com/640/480/cats/?25773",
             "gender": "F",
-            "rating": "24"
+            "likes": "97",
+            "dislikes": "83"
         }
     }
 }
