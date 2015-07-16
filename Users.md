@@ -141,4 +141,20 @@ Fail example:
 | ----------------------|:---------------:|-------------------------------------------------|
 | facebook_id           | Integer         | The user's Facebook id                          |
 
-  
+Example Success:
+
+`PUT` `http://donteatalone.paigelim.com/api/v1/users/1?facebook_id=1`
+```json
+{
+    "message": "User was successfully updated.",
+    "data": {
+        "user": {
+            "id": "1",
+            "email": "Bulah.Hettinger@Hoeger.com",
+            "facebook_id": "1",
+            "created_at": "2015-07-16 06:43:38",
+            "updated_at": "2015-07-16 06:45:33"
+        }
+    }
+}
+```
