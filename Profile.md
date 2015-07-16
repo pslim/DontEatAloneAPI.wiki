@@ -82,7 +82,18 @@ Success Example:
 
 ## PUT Requests
 
+### Update a profile
+
 `PUT` `http://donteatalone.paigelim.com/api/v1/profiles/<user_id>`
+
+| Parameter             | Type            | Description                                     |
+| ----------------------|:---------------:|-------------------------------------------------|
+| name                  | String          | The user's name                                 |
+| image_url             | String          | The user's display picture                      |
+| gender                | Char(1), 'M','F'| The user's gender                               |
+| age                   | Integer         | The user's age                                  |
+| description           | String          | The user may put a description about themselves |
+
 
 Success example: 
 `PUT` `http://donteatalone.paigelim.com/api/v1/profiles/1?name=blah`
