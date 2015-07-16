@@ -131,4 +131,14 @@ Fail example:
     }
 }
 ```
+
+## PUT Requests
+
+### Update a user
+`PUT` `http://donteatalone.paigelim.com/api/v1/users/<user_id>`
+
+| Parameter             | Type            | Description                                     |
+| ----------------------|:---------------:|-------------------------------------------------|
+| facebook_id           | Integer         | The user's Facebook id                          |
+
   
