@@ -99,24 +99,28 @@ Example:
 | description           | String          | The user may put a description about themselves |
 
 Example Success(profile fields optional):
+`POST` `http://donteatalone.paigelim.com/api/v1/users?email=test1234@email.com&password=Password&password_confirmation=Password`
 ```json
 {
     "user": {
-        "id": 201,
-        "email": "hi1@email.com",
-        "created_at": "2015-06-14 18:54:49",
-        "updated_at": "2015-06-14 18:54:49",
+        "id": "1002",
+        "email": "test1234@email.com",
+        "facebook_id": null,
+        "gcm_token": null,
+        "created_at": "2015-07-17 20:03:37",
+        "updated_at": "2015-07-17 20:03:37",
         "profile": {
-            "id": 200,
-            "user_id": 201,
+            "id": "1001",
+            "user_id": "1002",
             "name": null,
             "image_url": null,
             "gender": null,
             "age": null,
-            "rating": null,
+            "likes": null,
+            "dislikes": null,
             "description": null,
-            "created_at": "2015-06-14 18:54:49",
-            "updated_at": "2015-06-14 18:54:49"
+            "created_at": "2015-07-17 20:03:37",
+            "updated_at": "2015-07-17 20:03:37"
         }
     },
     "message": "User successfully created."
