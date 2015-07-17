@@ -147,6 +147,7 @@ Fail example:
 | Parameter             | Type            | Description                                     |
 | ----------------------|:---------------:|-------------------------------------------------|
 | facebook_id           | Integer         | The user's Facebook id                          |
+| gcm_token             | String          | The user's gcm token                            |
 
 Example Success:
 
