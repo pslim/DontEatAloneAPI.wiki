@@ -66,17 +66,19 @@ Example:
 {
     "user": {
         "id": "1",
-        "email": "Corwin.Clint@Sipes.com",
+        "email": "testing1@gmail.com",
+        "facebook_id": null,
+        "gcm_token": "fMeOvXgMwok:APA91bFFr4_GH7Le1i-Rrrx2x7s4_IY4jb7poh19zWnrp9fIWuhxI31pxgNsLFOja9LIzaFFOx50lx_L-OqzCBfBWqHkTwaH5mqCT3oi1ZwCAf_u9SQ3iXvpU_R5CGX0NJg6se89OC8Q",
         "profile": {
-            "id": "1",
+            "id": "2",
             "user_id": "1",
-            "name": "Jaida Rath",
-            "image_url": "http://lorempixel.com/640/480/cats/?24945",
-            "gender": "M",
-            "age": "36",
-            "likes": "19",
-            "dislikes": "9",
-            "description": "Et vero in doloremque recusandae nihil odio optio. Provident est velit est temporibus qui. Eveniet rerum vero expedita sit."
+            "name": "Dustin Kutch",
+            "image_url": "http://lorempixel.com/640/480/cats/?20260",
+            "gender": "F",
+            "age": "26",
+            "likes": "21",
+            "dislikes": "54",
+            "description": "Expedita ea ratione ut nihil accusamus qui et. Id dolor ut totam ad corporis unde similique et."
         }
     }
 }
