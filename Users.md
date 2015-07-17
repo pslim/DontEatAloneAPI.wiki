@@ -22,6 +22,8 @@
                 "image_url": "http://lorempixel.com/640/480/cats/?24945",
                 "gender": "M",
                 "age": "36",
+                "likes": "19",
+                "dislikes": "9",
                 "description": "Et vero in doloremque recusandae nihil odio optio. Provident est velit est temporibus qui. Eveniet rerum vero expedita sit."
             }
         },
@@ -35,6 +37,8 @@
                 "image_url": "http://lorempixel.com/640/480/cats/?72782",
                 "gender": "F",
                 "age": "53",
+                "likes": "60",
+                "dislikes": "36",
                 "description": "Aut eum voluptatem placeat eos ipsum aut. Ipsa possimus nesciunt neque quia expedita sapiente enim. Tempore corporis quibusdam maxime voluptates et. Molestiae odit aperiam tempora impedit consequuntur. Ducimus ducimus tempore necessitatibus et explicabo."
             }
         },
