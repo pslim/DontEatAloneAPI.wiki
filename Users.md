@@ -157,10 +157,11 @@ Example Success:
     "data": {
         "user": {
             "id": "1",
-            "email": "Bulah.Hettinger@Hoeger.com",
+            "email": "testing1@gmail.com",
             "facebook_id": "1",
-            "created_at": "2015-07-16 06:43:38",
-            "updated_at": "2015-07-16 06:45:33"
+            "gcm_token": null,
+            "created_at": "2015-07-17 19:58:43",
+            "updated_at": "2015-07-17 20:06:01"
         }
     }
 }
