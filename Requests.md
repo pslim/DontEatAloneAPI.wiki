@@ -9,7 +9,7 @@ Example
 
 `Match` is the match preference of the person who sent the request
 
-'Profile' is the profile of the person who sent the request
+`Profile` is the profile of the person who sent the request
 
 ```json
 {
