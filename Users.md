@@ -65,21 +65,18 @@ Example:
 ```json
 {
     "user": {
-        "id": 1,
-        "email": "Carolyne.Luettgen@yahoo.com",
-        "created_at": "2015-06-14 18:46:30",
-        "updated_at": "2015-06-14 18:46:30",
+        "id": "1",
+        "email": "Corwin.Clint@Sipes.com",
         "profile": {
-            "id": 1,
-            "user_id": 1,
-            "name": "Miss Lorna Dibbert",
-            "image_url": "http://lorempixel.com/640/480/cats/?60132",
-            "gender": "F",
-            "age": 21,
-            "rating": 77,
-            "description": "Minus voluptatem quisquam quibusdam sed. A quo sed fugit facilis perferendis dolores molestias. Sit veniam sed fuga aspernatur natus. Quas dignissimos perferendis voluptatibus incidunt nostrum quia possimus rerum.",
-            "created_at": "2015-06-14 18:46:46",
-            "updated_at": "2015-06-14 18:46:46"
+            "id": "1",
+            "user_id": "1",
+            "name": "Jaida Rath",
+            "image_url": "http://lorempixel.com/640/480/cats/?24945",
+            "gender": "M",
+            "age": "36",
+            "likes": "19",
+            "dislikes": "9",
+            "description": "Et vero in doloremque recusandae nihil odio optio. Provident est velit est temporibus qui. Eveniet rerum vero expedita sit."
         }
     }
 }
