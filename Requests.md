@@ -84,9 +84,51 @@ Example
 }
 ```
 
+## POST Requests
 
+### Create a new request(invite another user)
+`POST` `http://donteatalone.paigelim.com/api/v1/requests`
 
-| Parameter        | Type                | Description                                 |
-| ---------------- |:-------------------:|:-------------------------------------------:|
-| page             | Integer             | Change the page of items returned           |
-| limit            | Integer             | Limits the # of items returned              |
+| Parameter             | Type              | Description                                     |
+| ----------------------|:-----------------:|-------------------------------------------------|
+| user_id               | Required, Integer | The person sending the request                  |
+| to_user_id            | Required, Integer | The person receiving the request                |
+
+Example
+
+`POST` `http://donteatalone.paigelim.com/api/v1/requests?user_id=10&to_user_id=1`
+
+```json
+{
+    "request": {
+        "id": 3,
+        "user_id": "10",
+        "to_user_id": "1",
+        "match": {
+            "latitude": null,
+            "longitude": null,
+            "max_distance": null,
+            "min_age": null,
+            "max_age": null,
+            "min_price": null,
+            "max_price": null,
+            "gender": null,
+            "comment": null,
+            "start_time": null,
+            "end_time": null
+        },
+        "profile": {
+            "id": "11",
+            "user_id": "10",
+            "name": "Etha Stehr",
+            "image_url": "http://lorempixel.com/640/480/cats/?71257",
+            "gender": "F",
+            "age": "36",
+            "likes": "58",
+            "dislikes": "60",
+            "description": "Qui rerum quas qui veniam ipsam itaque. Non quis ex libero exercitationem in ipsam. Sed qui dolor nihil necessitatibus ullam."
+        }
+    },
+    "message": "Request successfully created."
+}
+```
