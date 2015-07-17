@@ -98,6 +98,10 @@ Example
 
 `POST` `http://donteatalone.paigelim.com/api/v1/requests?user_id=10&to_user_id=1`
 
+`Match` is the match preference of the person who sent the request
+
+`Profile` is the profile of the person who sent the request
+
 ```json
 {
     "request": {
