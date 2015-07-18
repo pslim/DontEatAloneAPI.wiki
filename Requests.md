@@ -109,3 +109,23 @@ Example
     "message": "Request successfully created."
 }
 ```
+### Accept a request
+
+`POST` `http://donteatalone.paigelim.com/api/v1/requests/<request_id>/accept`
+
+Example
+
+`POST` `http://donteatalone.paigelim.com/api/v1/requests/2/accept`
+
+```json
+{
+    "meeting": {
+        "user_id1": "4",
+        "user_id2": "351",
+        "updated_at": "2015-07-18 17:05:41",
+        "created_at": "2015-07-18 17:05:41",
+        "id": 3
+    },
+    "message": "User's request was successfully accepted. Meeting has been created."
+}
+```
