@@ -129,3 +129,19 @@ Example
     "message": "User's request was successfully accepted. Meeting has been created."
 }
 ```
+
+## DELETE Requests
+
+### Cancel/Reject a request
+
+`DELETE` `http://donteatalone.paigelim.com/api/v1/requests/<request_id>`
+
+Example:
+
+`DELETE` `http://donteatalone.paigelim.com/api/v1/requests/4`
+
+```json
+{
+    "message": "Request has been successfully deleted."
+}
+```
